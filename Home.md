@@ -23,3 +23,9 @@ Then add the following snippet at the top of the .js file:
 ```javascript
 const jsdb = require('@srbdev/jsdb')
 ```
+
+## How It Works
+
+Click here to use JSDB on the [command line](https://github.com/srbdev/jsdb/wiki/Command-Line).
+
+Click here to use JSDB as a [Node module](https://github.com/srbdev/jsdb/wiki/Node-Module).
